@@ -1,4 +1,4 @@
-COSYSMO (Constructive System Engineering Cost Model) là một mô hình tham số được phát triển để ước lượng chi phí xây dựng (tính bằng đơn vị Person Month - Tháng công) các hệ thống kỹ thuật phức hợp. Mô hình này cho phép ước lượng chi phí trên các khía cạnh như: 
+COSYSMO (Constructive System Engineering Cost Model) là một mô hình tham số heuristic được phát triển để ước lượng chi phí xây dựng (tính bằng đơn vị Person Month - Tháng công) các hệ thống kỹ thuật phức hợp. Mô hình này cho phép ước lượng chi phí trên các khía cạnh như: 
 * Số lượng Yêu cầu hệ thống (System requirements)
 * Số lượng Giao tiếp (System interfaces)
 * Số lượng Giải thuật riêng (System-specific algorithms)
@@ -7,6 +7,7 @@ COSYSMO (Constructive System Engineering Cost Model) là một mô hình tham s�
 Chỉ dẫn về cách hiểu và sử dụng đơn vị Tháng công có thể xem tại https://grants.nih.gov/grants/policy/person_months_faqs.htm
 
 COSYSMO được lấy cảm hứng từ các ý tưởng của Rechtin trong cuốn sách Systems Architecting: Creating and Building Complex Systems (1991) mà ở đó, tác giả đề cập đến 3 vấn đề mà các kỹ sư hệ thống cần nắm rõ, cụ thể: 
+
 _1. Hiểu rõ nền tảng kỹ thuật mà dựa trên đó, cấu trúc hệ thống được xây dựng_
 
 _2. Kinh nghiệm và các đánh giá thực tế_
