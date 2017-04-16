@@ -21,8 +21,13 @@ Bộ công cụ COSYSMO bao gồm 4 mục cơ bản: i. Xây dựng mô hình; i
 COSYSMO được phát triển bởi MIT và có thể sử dụng online tại địa chỉ http://cosysmo.mit.edu/
 
 Để tiến hành xây dựng mô hình COSYMO cho một dự án phức hợp, thì cần chú ý 4 chỉ dẫn sau:
+
 _1. Những chuyên gia tham gia xây dựng cần đồng thuận rằng các phương pháp heuristic là đúng và có lợi_
+
 _2. Các phương pháp heuristic phải ổn định (time-ỉnvariant)_
+
 _3. Các phương pháp heuristic phải có tính khái quát, tức là có thể ứng dụng trong nhiều điều kiện vận hành_
+
 _4. Giá trị của phương pháp heuristic phải có tính lặp lại_
+
 
